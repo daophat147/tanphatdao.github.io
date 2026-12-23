@@ -3,8 +3,8 @@
 # -----------------------------------------------------------------------------
 
 title: blank
-first_name: Tan Phat
-middle_name:
+first_name: Phat
+middle_name: Tan
 last_name: Dao
 
 contact_note: >
@@ -24,7 +24,7 @@ footer_text: >
   with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
-keywords: Tan Phat Dao, Dao Tan Phat, Soongsil University, materials chemistry, photocatalysis, MXene, graphene quantum dots, perovskites, MOFs, DFT, VASP, machine learning, high-entropy alloys, 3D printing, 4D printing, sustainable energy, environmental remediation
+keywords: Tan Phat Dao, Dao Tan Phat, Soongsil University, materials chemistry, photocatalysis, MXene, GQDs, perovskites, MOFs, DFT-VASP, machine learning, high-entropy alloys, 3D printing, 4D printing, sustainable energy, environmental remediation
 
 lang: en
 icon: ⚛️
