@@ -41,8 +41,8 @@ back_to_top: true
 # -----------------------------------------------------------------------------
 
 # repo color theme
-repo_theme_light: default 
-repo_theme_dark: dark 
+repo_theme_light: default
+repo_theme_dark: dark
 protect_email: true
 
 # Off by default: the free public github-profile-trophy instance is disabled
@@ -119,7 +119,7 @@ max_width: 1000px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true
 serve_schema_org: true
-og_image: 
+og_image:
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -148,7 +148,7 @@ blog_description: >
   Insights into materials chemistry, photocatalysis,
   computational materials science, machine learning,
   and academic research.
-  
+
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -177,7 +177,7 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: 
+disqus_shortname:
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
@@ -185,7 +185,6 @@ disqus_shortname:
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
 external_sources: []
-
 
 # -----------------------------------------------------------------------------
 # Newsletter
