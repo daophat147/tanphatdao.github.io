@@ -3,7 +3,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: Materials Chemistry Researcher | Department of Chemistry, <a href="https://www.ssu.ac.kr/">Soongsil University</a>, Republic of Korea
+subtitle: >
+  PhD Candidate in Chemistry |
+  Materials Chemistry |
+  Sustainable Catalysis |
+  Computational Materials Science
 
 profile:
 align: right
@@ -30,7 +34,7 @@ limit: 3
 
 Welcome to my academic website!
 
-I am **Tan Phat Dao**, a doctoral researcher in Chemistry at Soongsil University, Republic of Korea. I received my Master's degree in Organic Chemistry from the Institute of Chemistry, Vietnam Academy of Science and Technology (VAST), in 2021.
+I am **Tan Phat Dao**, a doctoral researcher in Chemistry at Soongsil University, Republic of Korea. I received my Master's degree in Organic Chemistry from the Graduate of Science and Technology, Vietnam Academy of Science and Technology (VAST), in 2021.
 
 My research focuses on the design and engineering of advanced functional materials for sustainable energy and environmental applications. I integrate experimental materials chemistry, density functional theory (DFT), machine learning (ML), and additive manufacturing to establish fundamental structure–property–performance relationships and accelerate the discovery of functional materials.
 
@@ -45,7 +49,7 @@ My current research interests include:
 - **Computational Materials Science:** Density functional theory, electronic structure calculations, surface chemistry, adsorption energetics, and catalytic mechanisms.
 - **AI-driven Materials Discovery:** Machine learning, artificial neural networks, high-throughput screening, and data-driven materials design.
 - **Advanced Manufacturing:** 3D/4D printing, shape-memory materials, and stimuli-responsive functional platforms.
-- **Sustainable Energy and Environment:** Hydrogen evolution, oxygen evolution, CO₂ reduction, energy storage, and environmental remediation.
+- **Sustainable Energy and Environment:** Hydrogen evolution, oxygen evolution, CO2 reduction, energy storage, and environmental remediation.
 
 ### Research Vision
 
