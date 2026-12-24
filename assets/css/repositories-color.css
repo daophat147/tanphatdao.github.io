@@ -1,0 +1,42 @@
+/* Repositories — Tan Phat Dao. Scoped to /repositories/. */
+
+.post:has(#td-repositories) > .post-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1.65rem, 5vw, 3.1rem);
+  margin: 0 0 1.5rem;
+  background: linear-gradient(118deg, #142f53, #195b81 52%, #087c79);
+  border-radius: 18px;
+  color: #fff;
+  text-align: left;
+  box-shadow: 0 10px 28px rgba(19, 55, 86, 0.13);
+}
+
+.post:has(#td-repositories) > .post-header::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-radial-gradient(circle at 91% 50%, transparent 0 35px, rgba(255, 255, 255, 0.12) 36px 37px, transparent 38px 54px);
+  mask-image: linear-gradient(90deg, transparent 45%, #000);
+}
+
+.post:has(#td-repositories) > .post-header .post-title {
+  margin: 0 0 0.65rem;
+  color: #fff !important;
+  font-size: clamp(2rem, 5vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-transform: capitalize;
+}
+
+.post:has(#td-repositories) > .post-header .post-description {
+  max-width: 38rem;
+  margin: 0;
+  color: #e6f6ff !important;
+  line-height: 1.65;
+  font-size: 1.03rem;
+}
