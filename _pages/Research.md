@@ -6,7 +6,9 @@ description: Research interests and scientific expertise
 nav: true
 nav_order: 2
 ---
+
 <link rel="stylesheet" href="{{ '/assets/css/academic-color.css' | relative_url }}">
+
 ## Research Overview
 
 My research integrates experimental materials chemistry, computational modelling, and artificial intelligence to develop advanced functional materials for sustainable energy, environmental, and agri-food applications.
