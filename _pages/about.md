@@ -11,7 +11,7 @@ subtitle: >
 
 profile:
 align: right
-image: prof_pic.jpg
+image: DTP.PNG
 image_circular: false
 more_info: >
 <p>Department of Chemistry</p>
