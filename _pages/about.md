@@ -4,32 +4,32 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-PhD Candidate in Chemistry |
-Materials Chemistry |
-Sustainable Catalysis |
-Computational Materials Science
+  PhD Candidate in Chemistry |
+  Materials Chemistry |
+  Sustainable Catalysis |
+  Computational Materials Science
 
 profile:
-align: right
-image: dtp.png
-image_circular: false
+  align: right
+  image: dtp.png
+  image_circular: false
 more_info: >
-<p>Department of Chemistry</p>
-<p>Soongsil University</p>
-<p>Seoul, Republic of Korea</p>
+  <p>Department of Chemistry</p>
+  <p>Soongsil University</p>
+  <p>Seoul, Republic of Korea</p>
 
 selected_papers: true
 social: true
 
 announcements:
-enabled: true
-scrollable: true
-limit: 5
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-enabled: false
-scrollable: true
-limit: 3
+  enabled: false
+  scrollable: true
+  limit: 3
 ---
 
 Welcome to my academic website!
