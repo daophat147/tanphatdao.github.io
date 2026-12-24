@@ -11,7 +11,7 @@ Computational Materials Science
 
 profile:
 align: right
-image: DTP.PNG
+image: dtp.png
 image_circular: false
 more_info: >
 <p>Department of Chemistry</p>
