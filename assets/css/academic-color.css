@@ -142,78 +142,6 @@
 }
 
 /* Featured articles retain their original links and metadata. */
-.featured-posts {
-  padding: 0 !important;
-  margin: 0 0 1.5rem !important;
-}
-
-.featured-posts > .row {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 1rem;
-  margin: 0 !important;
-}
-
-.featured-posts > .row > .col {
-  max-width: 100% !important;
-  width: auto !important;
-  min-width: 0;
-  padding: 0 !important;
-  margin: 0 !important;
-}
-
-.featured-posts .card {
-  --td-feature-a: #18385e;
-  --td-feature-b: #1e6ca0;
-  height: 100%;
-  min-height: 10.5rem;
-  margin: 0;
-  border: 0 !important;
-  border-radius: 13px !important;
-  overflow: hidden;
-  background: linear-gradient(140deg, var(--td-feature-a), var(--td-feature-b)) !important;
-  color: #ffffff !important;
-  box-shadow: 0 5px 15px rgba(20, 48, 76, 0.15);
-}
-
-.featured-posts > .row > .col:nth-child(2n) .card {
-  --td-feature-a: #493671;
-  --td-feature-b: #8058b6;
-}
-.featured-posts > .row > .col:nth-child(3n) .card {
-  --td-feature-a: #154b48;
-  --td-feature-b: #16877b;
-}
-
-.featured-posts .card-body {
-  padding: 1.3rem !important;
-}
-.featured-posts .card-title {
-  margin-bottom: 0.65rem;
-  font-size: 1.25rem !important;
-  font-weight: 650;
-  letter-spacing: -0.015em;
-  line-height: 1.3;
-  text-transform: none !important;
-  overflow-wrap: anywhere;
-}
-.featured-posts .card-title,
-.featured-posts .card-text,
-.featured-posts .card a,
-.featured-posts .card i,
-.featured-posts .post-meta {
-  color: #f1f8ff !important;
-}
-.featured-posts .card-text {
-  font-size: 0.93rem;
-  line-height: 1.5;
-}
-.featured-posts .post-meta {
-  font-size: 0.8rem;
-  margin-bottom: 0;
-  opacity: 0.88;
-}
 
 /* Post list: two-column cards on desktop, one column on mobile. */
 .post-list:has(.post-title) {
@@ -323,12 +251,6 @@
   width: 100% !important;
   max-width: 100% !important;
   padding: 0 !important;
-}
-.post-list > li img.card-img {
-  width: 100% !important;
-  height: 148px !important;
-  object-fit: cover;
-  border-radius: 7px;
 }
 
 /* === RESEARCH: the seven original headings and lists become paired cards. === */
@@ -528,7 +450,7 @@ html[data-theme="dark"] article:has(> #research-overview) > h2[id^="7-"] {
     padding: 1.65rem 1.2rem;
   }
 
-  .featured-posts > .row,
+  
   .post-list:has(.post-title),
   article:has(> #research-overview):has(> h2[id^="7-"]) {
     grid-template-columns: minmax(0, 1fr) !important;
