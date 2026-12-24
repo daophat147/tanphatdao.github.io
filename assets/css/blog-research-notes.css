@@ -223,9 +223,7 @@ html[data-theme="dark"] .td-notes {
   border-top: 4px solid var(--note-accent, var(--note-blue));
   background: linear-gradient(145deg, color-mix(in srgb, var(--note-accent, var(--note-blue)) 8%, var(--note-paper)), var(--note-paper) 80%);
   box-shadow: 0 5px 18px rgba(22, 42, 67, 0.06);
-  transition:
-    transform 180ms ease,
-    box-shadow 180ms ease;
+  transition: transform 180ms ease, box-shadow 180ms ease;
 }
 
 .td-notes .td-notes-card:hover {
@@ -236,11 +234,7 @@ html[data-theme="dark"] .td-notes {
 .td-notes .td-notes-featured {
   grid-column: 1 / -1;
   padding: clamp(1.25rem, 3.5vw, 2rem);
-  background: linear-gradient(
-    118deg,
-    color-mix(in srgb, var(--note-blue) 13%, var(--note-paper)),
-    color-mix(in srgb, var(--note-teal) 6%, var(--note-paper))
-  );
+  background: linear-gradient(118deg, color-mix(in srgb, var(--note-blue) 13%, var(--note-paper)), color-mix(in srgb, var(--note-teal) 6%, var(--note-paper)));
 }
 
 .td-notes .td-notes-card-top {
