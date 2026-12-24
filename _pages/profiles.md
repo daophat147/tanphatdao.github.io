@@ -1,5 +1,4 @@
 ---
-
 layout: profiles
 permalink: /people/
 title: people
@@ -8,16 +7,14 @@ nav: true
 nav_order: 7
 
 profiles:
-
-- align: left
-  image: dtp.png
-  content: about.md
-  image_circular: false
-  more_info: >
-    <p><strong>Tan Phat Dao</strong></p>
-    <p>PhD Candidate in Chemistry</p>
-    <p>Department of Chemistry</p>
-    <p>Soongsil University</p>
-    <p>Seoul, Republic of Korea</p>
-
+  - align: left
+    image: dtp.png
+    content: about.md
+    image_circular: false
+    more_info: >
+      <p><strong>Tan Phat Dao</strong></p>
+      <p>PhD Candidate in Chemistry</p>
+      <p>Department of Chemistry</p>
+      <p>Soongsil University</p>
+      <p>Seoul, Republic of Korea</p>
 ---
