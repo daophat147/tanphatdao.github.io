@@ -1,14 +1,65 @@
+# Public GitHub accounts and verified repositories.
 github_users:
-  - torvalds
-  - alshedivat
-
-repo_description_lines_max: 2
+  - tanphatdao
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - tanphatdao/tanphatdao.github.io
+
+profile:
+  name: Tan Phat Dao
+  username: tanphatdao
+  description: Computational chemistry, functional materials and data-driven materials discovery.
+
+repository_details:
+  "tanphatdao/tanphatdao.github.io":
+    title: Academic Website
+    description: Personal academic portfolio covering publications, research projects, teaching and scientific blog posts.
+    category: Academic portfolio
+    color: blue
+    tags:
+      - Jekyll
+      - GitHub Pages
+      - HTML
+      - CSS
+
+# Research interests and workflow topics; these are NOT public code repositories.
+research_areas:
+  - title: Computational Chemistry
+    icon: atom
+    color: blue
+    description: Atomistic modelling of materials, electronic properties and surface reaction mechanisms.
+    tags:
+      - DFT
+      - VASP
+      - DOS / PDOS
+      - Adsorption
+
+  - title: AI & Machine Learning
+    icon: brain
+    color: purple
+    description: Data-driven prediction of material properties and integration of machine learning with atomistic simulations.
+    tags:
+      - ANN
+      - ML-DFT
+      - HEAs
+      - Materials informatics
+
+  - title: Materials & Catalysis
+    icon: flask
+    color: green
+    description: Functional nanomaterials, heterostructures and catalysts for energy and environmental applications.
+    tags:
+      - Photocatalysis
+      - MXenes
+      - Perovskites
+      - HEAs
+
+  - title: Scientific Data Analysis
+    icon: chart-line
+    color: orange
+    description: Processing, modelling and visualisation of experimental and computational research data.
+    tags:
+      - Python
+      - MATLAB
+      - Kinetics
+      - Visualisation
