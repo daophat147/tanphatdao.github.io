@@ -1,0 +1,16 @@
+/* Academic CV | Phat Tan Dao. Styles are scoped to this page. */
+.post:has(#td-academic-cv) > .post-header {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #fff !important;
+  }
+
+  body:has(#td-academic-cv) .navbar,
+  body:has(#td-academic-cv) #progress,
+  body:has(#td-academic-cv) footer {
+    display: none !important;
+  }
+}
