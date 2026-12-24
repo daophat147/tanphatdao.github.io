@@ -235,7 +235,9 @@
   border-radius: 12px;
   background: var(--td-paper);
   box-shadow: 0 3px 12px rgba(25, 49, 77, 0.06);
-  transition: box-shadow 170ms ease, transform 170ms ease;
+  transition:
+    box-shadow 170ms ease,
+    transform 170ms ease;
 }
 .post-list > li:nth-child(6n + 2) {
   --td-post-accent: var(--td-green);
