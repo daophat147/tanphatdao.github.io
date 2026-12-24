@@ -1,0 +1,84 @@
+/* Research Notes | Phat Tan Dao. Scoped to the custom blog and research-note posts. */
+
+/* Individual posts retain the normal al-folio post layout. */
+.td-note-marker {
+  display: none;
+}
+
+.post:has(.td-note-marker) {
+  --article-accent: #1557a2;
+  --article-paper: var(--global-card-bg-color, var(--global-bg-color, #fff));
+}
+
+.post:has(.td-note-teal) {
+  --article-accent: #087c8a;
+}
+
+.post:has(.td-note-purple) {
+  --article-accent: #754bb1;
+}
+
+.post:has(.td-note-green) {
+  --article-accent: #08785d;
+}
+
+.post:has(.td-note-orange) {
+  --article-accent: #a85016;
+}
+
+.post:has(.td-note-rose) {
+  --article-accent: #ad3f68;
+}
+
+html[data-theme="dark"] .post:has(.td-note-marker) {
+  --article-accent: #91c4ff;
+}
+
+html[data-theme="dark"] .post:has(.td-note-teal) {
+  --article-accent: #79d7e6;
+}
+
+html[data-theme="dark"] .post:has(.td-note-purple) {
+  --article-accent: #cdb3ff;
+}
+
+html[data-theme="dark"] .post:has(.td-note-green) {
+  --article-accent: #7adbb9;
+}
+
+html[data-theme="dark"] .post:has(.td-note-orange) {
+  --article-accent: #ffbb85;
+}
+
+html[data-theme="dark"] .post:has(.td-note-rose) {
+  --article-accent: #f6a6c2;
+}
+
+.post:has(.td-note-marker) > .post-header {
+  background: color-mix(in srgb, var(--article-accent) 9%, var(--article-paper));
+  border-left: 5px solid var(--article-accent);
+  border-radius: 12px;
+  padding: clamp(1.2rem, 4vw, 2.25rem);
+  margin-bottom: 1.5rem;
+}
+
+.post:has(.td-note-marker) .post-title {
+  color: var(--global-text-color, #172b3b);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  font-size: clamp(1.85rem, 5vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.post:has(.td-note-marker) article h2 {
+  border-left: 4px solid var(--article-accent);
+  padding-left: 0.7rem;
+  color: var(--global-text-color, #172b3b);
+  font-size: 1.35rem;
+  font-weight: 650;
+  margin-top: 1.7rem;
+}
+
+.post:has(.td-note-marker) article {
+  line-height: 1.8;
+}
