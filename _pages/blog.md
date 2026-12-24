@@ -4,195 +4,68 @@ permalink: /blog/
 title: blog
 nav: true
 nav_order: 1
-pagination:
-  enabled: true
-  collection: posts
-  permalink: /page/:num/
-  per_page: 5
-  sort_field: date
-  sort_reverse: true
-  trail:
-    before: 1 # The number of links before the current page
-    after: 3 # The number of links after the current page
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/academic-color.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/blog-research-notes.css' | relative_url }}">
 
-<div class="post">
+{% assign research_notes = site.posts | where: "research_note", true %}
+{% assign note_topics = research_notes | map: "note_topic" | uniq %}
 
-{% assign blog_name_size = site.blog_name | size %}
-{% assign blog_description_size = site.blog_description | size %}
-
-{% if blog_name_size > 0 or blog_description_size > 0 %}
-
-  <div class="header-bar">
-    <h1>{{ site.blog_name }}</h1>
-    <h2>{{ site.blog_description }}</h2>
-  </div>
-  {% endif %}
-
-{% if site.display_tags and site.display_tags.size > 0 or site.display_categories and site.display_categories.size > 0 %}
-
-  <div class="tag-category-list">
-    <ul class="p-0 m-0">
-      {% for tag in site.display_tags %}
-        <li>
-          <i class="fa-solid fa-hashtag fa-sm"></i> <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
-        </li>
-        {% unless forloop.last %}
-          <p>&bull;</p>
-        {% endunless %}
-      {% endfor %}
-      {% if site.display_categories.size > 0 and site.display_tags.size > 0 %}
-        <p>&bull;</p>
-      {% endif %}
-      {% for category in site.display_categories %}
-        <li>
-          <i class="fa-solid fa-tag fa-sm"></i> <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category }}</a>
-        </li>
-        {% unless forloop.last %}
-          <p>&bull;</p>
-        {% endunless %}
-      {% endfor %}
-    </ul>
-  </div>
-  {% endif %}
-
-{% assign featured_posts = site.posts | where: "featured", "true" %}
-{% if featured_posts.size > 0 %}
-<br>
-
-<div class="container featured-posts">
-{% assign is_even = featured_posts.size | modulo: 2 %}
-<div class="row row-cols-{% if featured_posts.size <= 2 or is_even == 0 %}2{% else %}3{% endif %}">
-{% for post in featured_posts %}
-<div class="col mb-4">
-<a href="{{ post.url | relative_url }}">
-<div class="card hoverable">
-<div class="row g-0">
-<div class="col-md-12">
-<div class="card-body">
-<div class="float-right">
-<i class="fa-solid fa-thumbtack fa-xs"></i>
-</div>
-<h3 class="card-title text-lowercase">{{ post.title }}</h3>
-<p class="card-text">{{ post.description }}</p>
-
-                    {% if post.external_source == blank %}
-                      {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
-                    {% else %}
-                      {% assign read_time = post.feed_content | strip_html | number_of_words | divided_by: 180 | plus: 1 %}
-                    {% endif %}
-                    {% assign year = post.date | date: "%Y" %}
-
-                    <p class="post-meta">
-                      {{ read_time }} min read &nbsp; &middot; &nbsp;
-                      <a href="{{ year | prepend: '/blog/' | relative_url }}">
-                        <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-        </div>
-      {% endfor %}
-      </div>
+<div class="td-notes" id="td-research-notes">
+  <header class="td-notes-hero">
+    <h1>Research Notes</h1>
+    <p>Exploring the intersection of experimental chemistry, computational science and artificial intelligence.</p>
+    <div class="td-notes-hero-footer">
+      <span>Phat Tan Dao · Academic &amp; Scientific Blog</span>
+      <a href="{{ '/research/' | relative_url }}">Research interests ↗</a>
     </div>
-    <hr>
-
-{% endif %}
-
-  <ul class="post-list">
-
-    {% if page.pagination.enabled %}
-      {% assign postlist = paginator.posts %}
-    {% else %}
-      {% assign postlist = site.posts %}
-    {% endif %}
-
-    {% for post in postlist %}
-
-    {% if post.external_source == blank %}
-      {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
-    {% else %}
-      {% assign read_time = post.feed_content | strip_html | number_of_words | divided_by: 180 | plus: 1 %}
-    {% endif %}
-    {% assign year = post.date | date: "%Y" %}
-    {% assign tags = post.tags | join: "" %}
-    {% assign categories = post.categories | join: "" %}
-
-    <li>
-
-{% if post.thumbnail %}
-
-<div class="row">
-          <div class="col-sm-9">
-{% endif %}
-        <h3>
-        {% if post.redirect == blank %}
-          <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        {% elsif post.redirect contains '://' %}
-          <a class="post-title" href="{{ post.redirect }}" target="_blank">{{ post.title }}</a>
-          <svg width="2rem" height="2rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
-            <path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path>
-          </svg>
-        {% else %}
-          <a class="post-title" href="{{ post.redirect | relative_url }}">{{ post.title }}</a>
-        {% endif %}
-      </h3>
-      <p>{{ post.description }}</p>
-      <p class="post-meta">
-        {{ read_time }} min read &nbsp; &middot; &nbsp;
-        {{ post.date | date: '%B %d, %Y' }}
-        {% if post.external_source %}
-        &nbsp; &middot; &nbsp; {{ post.external_source }}
-        {% endif %}
-      </p>
-      <p class="post-tags">
-        <a href="{{ year | prepend: '/blog/' | relative_url }}">
-          <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
-
-          {% if tags != "" %}
-          &nbsp; &middot; &nbsp;
-            {% for tag in post.tags %}
-            <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">
-              <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
-              {% unless forloop.last %}
-                &nbsp;
-              {% endunless %}
-              {% endfor %}
+  </header>
+  {% if research_notes.size > 0 %}
+    <section class="td-notes-controls" id="td-notes-controls" aria-label="Find research notes" hidden>
+      <div class="td-notes-search">
+        <label for="td-notes-search">Search research notes</label>
+        <input type="search" id="td-notes-search" autocomplete="off" placeholder="Search by title, keyword or topic">
+      </div>
+      <div class="td-notes-topics" role="group" aria-label="Filter by research topic">
+        <button type="button" class="td-notes-filter td-note-blue" data-filter-topic="all" aria-pressed="true">All notes</button>
+        {% for topic in note_topics %}
+          {% assign topic_note = research_notes | where: "note_topic", topic | first %}
+          {% if topic != blank %}
+            <button type="button" class="td-notes-filter td-note-{{ topic_note.note_color | default: 'blue' }}" data-filter-topic="{{ topic | escape }}" aria-pressed="false">
+              {{ topic | escape }}
+            </button>
           {% endif %}
-
-          {% if categories != "" %}
-          &nbsp; &middot; &nbsp;
-            {% for category in post.categories %}
-            <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">
-              <i class="fa-solid fa-tag fa-sm"></i> {{ category }}</a>
-              {% unless forloop.last %}
-                &nbsp;
-              {% endunless %}
-              {% endfor %}
-          {% endif %}
-    </p>
-
-{% if post.thumbnail %}
-
+        {% endfor %}
+      </div>
+    </section>
+    <section class="td-notes-list" aria-labelledby="td-notes-list-title">
+      <div class="td-notes-section-head">
+        <h2 id="td-notes-list-title">Latest research notes</h2>
+        <span id="td-notes-result" role="status" aria-live="polite">{{ research_notes.size }} articles</span>
+      </div>
+      <div class="td-notes-grid" id="td-notes-grid">
+        {% for post in research_notes %}
+          {% assign read_time = post.content | strip_html | number_of_words | divided_by: 200 | plus: 1 %}
+          <article class="td-notes-card td-note-{{ post.note_color | default: 'blue' }}{% if post.note_featured %} td-notes-featured{% endif %}" data-note-topic="{{ post.note_topic | escape }}" data-note-tags="{{ post.tags | join: ' ' | escape }}">
+            <div class="td-notes-card-top">
+              <span class="td-notes-topic-label">{{ post.note_topic | escape }}</span>
+              {% if post.note_featured %}<span class="td-notes-feature-label">Featured</span>{% endif %}
+            </div>
+            <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+            <p class="td-notes-summary">{{ post.description | escape }}</p>
+            <div class="td-notes-meta">
+              <span>{{ post.date | date: "%b %d, %Y" }} · {{ read_time }} min read</span>
+              <a class="td-notes-read" href="{{ post.url | relative_url }}">Read article <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+      <p class="td-notes-empty" id="td-notes-empty" hidden>No matching notes. Try another keyword or topic.</p>
+    </section>
+  {% else %}
+    <p class="td-notes-empty">Research notes will appear here when the first article is added to the website.</p>
+  {% endif %}
+  <p class="td-notes-footer">For published scientific articles, see my <a href="{{ '/publications/' | relative_url }}">publications</a> or <a href="https://scholar.google.com/citations?user=G8zcmXgAAAAJ">Google Scholar profile</a>.</p>
 </div>
 
-  <div class="col-sm-3">
-    <img class="card-img" src="{{ post.thumbnail | relative_url }}" style="object-fit: cover; height: 90%" alt="image">
-  </div>
-</div>
-{% endif %}
-    </li>
-
-    {% endfor %}
-
-  </ul>
-
-{% if page.pagination.enabled %}
-{% include pagination.liquid %}
-{% endif %}
-
-</div>
+<script src="{{ '/assets/js/blog-research-notes.js' | relative_url }}" defer></script>
