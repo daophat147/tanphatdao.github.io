@@ -1,4 +1,12 @@
 /* Repositories — Tan Phat Dao. Scoped to /repositories/. */
+.td-repos {
+  --repo-text: var(--global-text-color, #172334);
+  --repo-muted: var(--global-text-color-light, #556579);
+  --repo-bg: var(--global-card-bg-color, var(--global-bg-color, #ffffff));
+  --repo-border: var(--global-divider-color, #dce4ed);
+  color: var(--repo-text);
+  line-height: 1.65;
+}
 
 .post:has(#td-repositories) > .post-header {
   position: relative;
@@ -39,4 +47,288 @@
   color: #e6f6ff !important;
   line-height: 1.65;
   font-size: 1.03rem;
+}
+
+.td-repos *,
+.td-repos *::before,
+.td-repos *::after {
+  box-sizing: border-box;
+}
+
+.td-repos-profile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+  padding: 1.35rem;
+  border-radius: 16px;
+  border: 1px solid var(--repo-border);
+  background: linear-gradient(135deg, color-mix(in srgb, #1b7194 8%, var(--repo-bg)), var(--repo-bg));
+  box-shadow: 0 5px 18px rgba(22, 42, 67, 0.06);
+}
+
+.td-repos-avatar {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  border-radius: 16px;
+  background: #172e4c;
+  font-size: 2rem;
+  color: #fff;
+}
+
+.td-repos-profile-text {
+  min-width: 0;
+  flex: 1 1 230px;
+}
+
+.td-repos-profile-text h2 {
+  margin: 0;
+  color: var(--repo-text);
+  font-size: 1.36rem;
+  font-weight: 700;
+}
+
+.td-repos-profile-text p {
+  margin: 0;
+  color: var(--repo-muted);
+  font-size: 0.94rem;
+}
+
+.td-repos-profile-text .td-repos-handle {
+  margin: 0.12rem 0 0.45rem;
+  color: var(--repo-text);
+}
+
+.td-repos-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 44px;
+  padding: 0.62rem 1rem;
+  border-radius: 9px;
+  font-weight: 650;
+  font-size: 0.88rem;
+  text-decoration: none !important;
+}
+
+.td-repos-button-primary {
+  background: #17617c;
+  color: #fff !important;
+}
+
+.td-repos-button-primary:hover {
+  background: #164766;
+}
+
+.td-repos-section {
+  margin-top: 2.25rem;
+}
+
+.td-repos-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--repo-border);
+  margin-bottom: 1rem;
+}
+
+.td-repos-section-head h2 {
+  color: var(--repo-text);
+  font-size: clamp(1.22rem, 3vw, 1.65rem);
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.td-repos-section-head a {
+  color: var(--global-theme-color, #17617c);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.td-repos-intro {
+  margin: 0 0 1rem;
+  color: var(--repo-muted);
+  font-size: 0.95rem;
+}
+
+.td-repos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.td-repos-grid > :only-child {
+  grid-column: 1 / -1;
+}
+
+.td-repos-blue {
+  --repo-accent: #1557a2;
+}
+
+.td-repos-purple {
+  --repo-accent: #7150b5;
+}
+
+.td-repos-green {
+  --repo-accent: #08785d;
+}
+
+.td-repos-orange {
+  --repo-accent: #a85016;
+}
+
+html[data-theme="dark"] .td-repos-blue {
+  --repo-accent: #91bfff;
+}
+
+html[data-theme="dark"] .td-repos-purple {
+  --repo-accent: #c9aeff;
+}
+
+html[data-theme="dark"] .td-repos-green {
+  --repo-accent: #71dbb9;
+}
+
+html[data-theme="dark"] .td-repos-orange {
+  --repo-accent: #ffbb83;
+}
+
+.td-repos-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  min-width: 0;
+  height: 100%;
+  padding: 1.2rem;
+  border: 1px solid var(--repo-border);
+  border-top: 4px solid var(--repo-accent, #1557a2);
+  border-radius: 14px;
+  background: linear-gradient(150deg, color-mix(in srgb, var(--repo-accent) 7%, var(--repo-bg)), var(--repo-bg) 75%);
+  box-shadow: 0 5px 18px rgba(22, 42, 67, 0.06);
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.td-repos-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(22, 42, 67, 0.11);
+}
+
+.td-repos-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.td-repos-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--repo-accent) 13%, var(--repo-bg));
+  color: var(--repo-accent);
+  font-size: 1.24rem;
+}
+
+.td-repos-category {
+  color: var(--repo-accent);
+  font-size: 0.77rem;
+  font-weight: 650;
+  text-align: right;
+}
+
+.td-repos-card h3 {
+  margin: 0;
+  color: var(--repo-accent);
+  font-size: 1.17rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.td-repos-card p {
+  margin: 0;
+  color: var(--repo-muted);
+  font-size: 0.94rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.td-repos-card h3 a {
+  color: inherit;
+}
+
+.td-repos-card .td-repos-slug {
+  font-size: 0.81rem;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.td-repos-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none !important;
+  margin: auto 0 0 !important;
+  padding: 0.25rem 0 0 !important;
+}
+
+.td-repos-tags li {
+  margin: 0 !important;
+  padding: 0.23rem 0.58rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--repo-accent) 11%, var(--repo-bg));
+  color: var(--repo-accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.td-repos-card-link {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  padding-top: 0.4rem;
+  color: var(--repo-accent) !important;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.td-repos a:focus-visible {
+  outline: 2px solid var(--global-theme-color, #17617c);
+  outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+  .td-repos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .td-repos-profile .td-repos-button {
+    width: 100%;
+  }
+
+  .td-repos-card {
+    padding: 1.05rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .td-repos-card {
+    transition: none;
+  }
+
+  .td-repos-card:hover {
+    transform: none;
+  }
 }
