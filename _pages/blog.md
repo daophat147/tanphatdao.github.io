@@ -15,7 +15,7 @@ pagination:
     before: 1 # The number of links before the current page
     after: 3 # The number of links after the current page
 ---
-
+<link rel="stylesheet" href="{{ '/assets/css/academic-color.css' | relative_url }}">
 <div class="post">
 
 {% assign blog_name_size = site.blog_name | size %}
