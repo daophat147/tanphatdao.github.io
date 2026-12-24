@@ -9,7 +9,7 @@ nav_order: 7
 
 profiles:
   - align: left
-    image: DTP.PNG
+    image: dtp.png
     content: about.md
     image_circular: false
     more_info: >
