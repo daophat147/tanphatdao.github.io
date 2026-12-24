@@ -6,12 +6,12 @@ description: Connecting experimental materials chemistry, atomistic modelling an
   catalysts.
 permalink: /blog/2026/intelligent-catalyst-design/
 tags:
-- materials-science
-- photocatalysis
-- dft
-- machine-learning
+  - materials-science
+  - photocatalysis
+  - dft
+  - machine-learning
 categories:
-- research
+  - research
 research_note: true
 note_topic: Research perspectives
 note_color: blue

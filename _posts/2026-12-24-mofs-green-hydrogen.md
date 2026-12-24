@@ -6,12 +6,12 @@ description: How metal–organic frameworks, active sites and electrochemical ch
   research.
 permalink: /blog/2026/mofs-green-hydrogen/
 tags:
-- electrocatalysis
-- her
-- mofs
-- materials-science
+  - electrocatalysis
+  - her
+  - mofs
+  - materials-science
 categories:
-- research
+  - research
 research_note: true
 note_topic: Sustainable energy
 note_color: green

@@ -6,12 +6,12 @@ description: An academic pathway through chemical engineering, organic chemistry
   in South Korea.
 permalink: /blog/2026/academic-journey-applied-chemistry-to-phd/
 tags:
-- research
-- career
-- academic-life
-- materials-science
+  - research
+  - career
+  - academic-life
+  - materials-science
 categories:
-- academic-life
+  - academic-life
 research_note: true
 note_topic: Academic journey
 note_color: rose

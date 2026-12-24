@@ -6,12 +6,12 @@ description: A practical framework for interpreting electronic structure and bui
   interfaces.
 permalink: /blog/2026/dft-dos-pdos-charge-transfer/
 tags:
-- dft
-- vasp
-- materials-science
-- electronic-structure
+  - dft
+  - vasp
+  - materials-science
+  - electronic-structure
 categories:
-- tutorials
+  - tutorials
 research_note: true
 note_topic: Computational chemistry
 note_color: blue

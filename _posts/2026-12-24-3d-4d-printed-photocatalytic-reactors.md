@@ -5,12 +5,12 @@ date: 2026-12-24 14:50:00 +0900
 description: Why reactor geometry, photocatalyst immobilization and responsive materials matter alongside catalyst chemistry.
 permalink: /blog/2026/3d-4d-printed-photocatalytic-reactors/
 tags:
-- 3d-printing
-- photocatalysis
-- materials-science
-- mxene
+  - 3d-printing
+  - photocatalysis
+  - materials-science
+  - mxene
 categories:
-- research
+  - research
 research_note: true
 note_topic: 3D & 4D printing
 note_color: teal

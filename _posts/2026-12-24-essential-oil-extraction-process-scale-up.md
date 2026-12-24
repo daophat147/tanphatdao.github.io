@@ -1,16 +1,16 @@
 ---
 layout: post
-title: 'Essential Oil Extraction: From Kinetic Models to Process Scale-Up'
+title: "Essential Oil Extraction: From Kinetic Models to Process Scale-Up"
 date: 2026-12-24 14:10:00 +0900
 description: Connecting extraction kinetics, process parameters and pilot-scale research in the valorization of natural products.
 permalink: /blog/2026/essential-oil-extraction-process-scale-up/
 tags:
-- essential-oils
-- process-optimization
-- rsm
-- food-chemistry
+  - essential-oils
+  - process-optimization
+  - rsm
+  - food-chemistry
 categories:
-- research
+  - research
 research_note: true
 note_topic: Applied chemistry
 note_color: orange

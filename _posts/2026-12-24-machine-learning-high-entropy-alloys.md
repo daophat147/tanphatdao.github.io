@@ -6,12 +6,12 @@ description: A proposed framework for combining elemental descriptors, DFT energ
   screening.
 permalink: /blog/2026/machine-learning-high-entropy-alloys/
 tags:
-- machine-learning
-- dft
-- high-entropy-alloys
-- materials-science
+  - machine-learning
+  - dft
+  - high-entropy-alloys
+  - materials-science
 categories:
-- research
+  - research
 research_note: true
 note_topic: AI & machine learning
 note_color: purple
