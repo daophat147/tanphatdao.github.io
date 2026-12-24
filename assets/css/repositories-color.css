@@ -215,7 +215,9 @@ html[data-theme="dark"] .td-repos-orange {
   border-radius: 14px;
   background: linear-gradient(150deg, color-mix(in srgb, var(--repo-accent) 7%, var(--repo-bg)), var(--repo-bg) 75%);
   box-shadow: 0 5px 18px rgba(22, 42, 67, 0.06);
-  transition: box-shadow 180ms ease, transform 180ms ease;
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease;
 }
 
 .td-repos-card:hover {
