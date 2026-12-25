@@ -308,3 +308,76 @@ html[data-theme="dark"] .tp-about .tp-metrics > div {
 html[data-theme="dark"] .tp-about a {
   color: #9edbd1;
 }
+
+.tp-education-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--tp-ink);
+}
+.tp-education-head h2 {
+  margin: 0;
+}
+.tp-education-head a {
+  font-size: 0.9rem;
+}
+.tp-education-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.tp-education-list li {
+  --degree-accent: #186961;
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  padding-top: 1.5rem;
+}
+.tp-education-list li + li {
+  --degree-accent: #805723;
+}
+.tp-education-period {
+  color: var(--degree-accent);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.tp-education-entry {
+  position: relative;
+  border-left: 1px solid var(--tp-line);
+  padding: 0 0 1rem 1.5rem;
+}
+.tp-education-entry::before {
+  content: "";
+  position: absolute;
+  top: 0.45rem;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--degree-accent);
+}
+.tp-about .tp-education-result {
+  color: var(--degree-accent);
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--tp-line);
+  font-size: 0.9rem;
+  margin: 0;
+}
+html[data-theme="dark"] .tp-education-list li {
+  --degree-accent: #91d7cc;
+}
+html[data-theme="dark"] .tp-education-list li + li {
+  --degree-accent: #ebc893;
+}
+@media (max-width: 600px) {
+  .tp-education-list li {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+  .tp-education-entry {
+    padding-left: 1rem;
+    margin-left: 0.25rem;
+  }
+}
