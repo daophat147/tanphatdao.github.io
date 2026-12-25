@@ -80,7 +80,7 @@ nav_order: 1
   <section class="tp-postharvest tp-panel">
     <div>
       <small>Food science · Vietnam</small>
-      <h2>Postharvest processing and preservation of fruit</h2>
+      <h2>Turning agricultural by-products into food and beverages</h2>
       <p>My research in Vietnam explores how to preserve the quality of local crops after harvest and make fuller use of what each harvest yields. I study how handling and storage affect fruit quality and shelf life, and I develop ways to turn agricultural by-products into foods, beverages, and useful ingredients. My projects range from extracting essential oils from citrus peels to developing products such as soft-dried fruit preserves, teas, and other drinks from locally available materials, including cashew apples and broken rice. By developing processing methods that local businesses can adopt, I aim to help bring these products to market and support a circular economy that increases the value of local crops and creates jobs in farming communities.</p>
     </div>
     <figure class="tp-processing">
@@ -94,55 +94,32 @@ nav_order: 1
     <p>For functionalized MXenes, graphene quantum dots and multicomponent heterostructures, I use density functional theory (DFT) alongside experiments to relate electronic structure to charge transfer and reaction energetics. In photocatalysis, I study how interfaces influence charge-transfer kinetics. For electrochemical hydrogen evolution, I ask how surface chemistry can tune hydrogen adsorption free energy (ΔG<sub>H*</sub>) while preserving electrochemical stability.</p>
     <p>I aim to use machine learning and deep learning with DFT and experimental data to select promising materials for synthesis and 4D printing. My experience bringing food-processing methods to pilot scale in Vietnam shapes how I evaluate these ideas for clean energy, environmental and agri-food applications.</p>
   </section>
-<section class="tp-education" id="education">
-  <h2>Education</h2>
-  <p class="tp-edu-subtitle">Academic background &amp; qualifications</p>
-
-  <div class="tp-edu-card tp-edu-phd">
-    <div class="tp-edu-date">2023 – Present · Expected February 2027</div>
-    <h3>PhD Candidate in Chemistry</h3>
-    <h4>Soongsil University</h4>
-    <div class="tp-edu-location">Seoul, South Korea</div>
-
-    <p>
-      Doctoral final defense successfully completed. Research in advanced
-      photocatalytic nanomaterials, 3D/4D-printed reactors, electrochemical
-      catalysis, DFT and machine learning.
-    </p>
-
-    <div class="tp-edu-tags">
-      <span>GPA: 4.43/4.50</span>
-      <span>Defense completed</span>
+<section class="tp-education" id="education" aria-labelledby="education-title">
+    <div class="tp-education-head">
+      <h2 id="education-title">Education</h2>
+      <a href="{{ '/cv/' | relative_url }}">Full academic CV →</a>
     </div>
-
-  </div>
-
-  <div class="tp-edu-card tp-edu-master">
-    <div class="tp-edu-date">2019 – 2021</div>
-    <h3>Master of Science in Organic Chemistry</h3>
-    <h4>Vietnam Academy of Science and Technology (VAST)</h4>
-    <div class="tp-edu-location">Vietnam</div>
-
-    <p>
-      Research on kinetic modelling and extraction of essential oils
-      from citrus fruit peels in the Mekong Delta.
-    </p>
-
-    <div class="tp-edu-tags">
-      <span>GPA: 3.54/4.00</span>
-      <span>Thesis grade: 9.70/10</span>
-    </div>
-
-    <p class="tp-edu-award">
-      🏅 Vingroup Innovation Foundation (VINIF) Scholarship
-    </p>
-
-  </div>
-
-  <a class="tp-edu-link" href="{{ '/cv/' | relative_url }}">
-    View Full Academic CV →
-  </a>
-</section>  
+    <ol class="tp-education-list">
+      <li>
+        <div class="tp-education-period">2023–present</div>
+        <div class="tp-education-entry">
+          <h3>PhD Candidate in Chemistry</h3>
+          <p><strong>Soongsil University</strong> · Seoul, South Korea</p>
+          <p>My doctoral research combines 3D/4D-printed photocatalytic reactors, electrochemical catalysis, density functional theory and machine learning.</p>
+          <p class="tp-education-result"><strong>GPA 4.43/4.50</strong> · Defense completed · Graduation expected February 2027</p>
+        </div>
+      </li>
+      <li>
+        <div class="tp-education-period">2019–2021</div>
+        <div class="tp-education-entry">
+          <h3>Master of Science in Organic Chemistry</h3>
+          <p><strong>Vietnam Academy of Science and Technology</strong> · Vietnam</p>
+          <p>I modelled the kinetics of essential oil extraction from citrus peels in the Mekong Delta. My studies were supported by a Vingroup Innovation Foundation (VINIF) scholarship.</p>
+          <p class="tp-education-result"><strong>GPA 3.54/4.00</strong> · Thesis grade 9.70/10</p>
+        </div>
+      </li>
+    </ol>
+  </section>
   <section class="tp-collaboration" id="collaboration">
     <h2>Research Collaboration</h2>
     <p>I welcome international research collaborations, academic exchanges and interdisciplinary discussions on advanced functional materials for photocatalysis and sustainable energy technologies.</p>
