@@ -20,14 +20,12 @@ nav_order: 4
       <p class="td-repos-handle">@{{ profile.username | escape }}</p>
       <p>{{ profile.description | escape }}</p>
     </div>
-    <a class="td-repos-button td-repos-button-primary" href="https://github.com/{{ profile.username | escape }}">
-      GitHub profile <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-    </a>
+
   </section>
   <section class="td-repos-section" aria-labelledby="td-public-repos">
     <div class="td-repos-section-head">
       <h2 id="td-public-repos">Public repositories</h2>
-      <a href="https://github.com/{{ profile.username | escape }}?tab=repositories">All on GitHub <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+
     </div>
     <div class="td-repos-grid">
       {% for repo in repo_data.github_repos %}
@@ -38,7 +36,7 @@ nav_order: 4
             <span class="td-repos-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></span>
             {% if details.category %}<span class="td-repos-category">{{ details.category | escape }}</span>{% endif %}
           </div>
-          <h3><a href="https://github.com/{{ repo | escape }}">{{ details.title | default: repo_name | escape }}</a></h3>
+          <h3>{{ details.title | default: repo_name | escape }}</h3>
           <p class="td-repos-slug">{{ repo | escape }}</p>
           {% if details.description %}<p>{{ details.description | escape }}</p>{% endif %}
           {% if details.tags %}
@@ -46,7 +44,7 @@ nav_order: 4
               {% for tag in details.tags %}<li>{{ tag | escape }}</li>{% endfor %}
             </ul>
           {% endif %}
-          <a class="td-repos-card-link" href="https://github.com/{{ repo | escape }}">View repository <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+
         </article>
       {% endfor %}
     </div>
