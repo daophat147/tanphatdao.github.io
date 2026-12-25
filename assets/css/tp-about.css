@@ -244,11 +244,6 @@
   background: #f3eff8;
 }
 
-.tp-about .tp-rows p {
-  padding: 0 0 14px;
-  border-bottom: 1px solid var(--tp-line);
-}
-
 .tp-about .tp-links {
   display: flex;
   flex-wrap: wrap;
