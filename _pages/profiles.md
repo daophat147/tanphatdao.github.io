@@ -3,7 +3,7 @@ layout: profiles
 permalink: /people/
 title: people
 description: Researchers, academic collaborators, and scientific networks.
-nav: true
+nav: false
 nav_order: 7
 
 profiles:
