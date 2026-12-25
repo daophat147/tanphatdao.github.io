@@ -3,7 +3,9 @@
   --tp-muted: #526760;
   --tp-line: #cbdad2;
   color: var(--tp-ink);
-  font: 16px/1.65 system-ui, sans-serif;
+  font:
+    16px/1.65 system-ui,
+    sans-serif;
   width: 100%;
   max-width: 1040px;
   margin: 0 auto;
@@ -54,7 +56,9 @@
 .tp-about small {
   display: block;
   color: var(--tp-muted);
-  font: 700 12px/1.5 system-ui, sans-serif;
+  font:
+    700 12px/1.5 system-ui,
+    sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-bottom: 8px;
@@ -115,7 +119,9 @@
 
 .tp-about .tp-metrics b {
   display: block;
-  font: 500 clamp(25px, 3vw, 36px)/1.2 Georgia, serif;
+  font:
+    500 clamp(25px, 3vw, 36px)/1.2 Georgia,
+    serif;
   margin-bottom: 6px;
 }
 
@@ -212,7 +218,9 @@
   border: 0;
   background: transparent;
   color: inherit;
-  font: 500 clamp(20px, 2.5vw, 27px)/1.35 Georgia, serif;
+  font:
+    500 clamp(20px, 2.5vw, 27px)/1.35 Georgia,
+    serif;
 }
 
 .tp-about .tp-postharvest {
