@@ -94,30 +94,53 @@ nav_order: 1
     <p>For functionalized MXenes, graphene quantum dots and multicomponent heterostructures, I use density functional theory (DFT) alongside experiments to relate electronic structure to charge transfer and reaction energetics. In photocatalysis, I study how interfaces influence charge-transfer kinetics. For electrochemical hydrogen evolution, I ask how surface chemistry can tune hydrogen adsorption free energy (ΔG<sub>H*</sub>) while preserving electrochemical stability.</p>
     <p>I aim to use machine learning and deep learning with DFT and experimental data to select promising materials for synthesis and 4D printing. My experience bringing food-processing methods to pilot scale in Vietnam shapes how I evaluate these ideas for clean energy, environmental and agri-food applications.</p>
   </section>
-  <section class="tp-rows">
-    <h2>Education</h2>
+<section class="tp-education" id="education">
+  <h2>Education</h2>
+  <p class="tp-edu-subtitle">Academic background &amp; qualifications</p>
+
+  <div class="tp-edu-card tp-edu-phd">
+    <div class="tp-edu-date">2023 – Present · Expected February 2027</div>
+    <h3>PhD Candidate in Chemistry</h3>
+    <h4>Soongsil University</h4>
+    <div class="tp-edu-location">Seoul, South Korea</div>
+
     <p>
-      <small>2023–present · Seoul, Republic of Korea</small>
-      <br />
-      <b>PhD candidate in Chemistry, Soongsil University</b>
-      <br />
-      GPA 4.43/4.50 · Expected degree February 2027.
+      Doctoral final defense successfully completed. Research in advanced
+      photocatalytic nanomaterials, 3D/4D-printed reactors, electrochemical
+      catalysis, DFT and machine learning.
     </p>
+
+    <div class="tp-edu-tags">
+      <span>GPA: 4.43/4.50</span>
+      <span>Defense completed</span>
+    </div>
+  </div>
+
+  <div class="tp-edu-card tp-edu-master">
+    <div class="tp-edu-date">2019 – 2021</div>
+    <h3>Master of Science in Organic Chemistry</h3>
+    <h4>Vietnam Academy of Science and Technology (VAST)</h4>
+    <div class="tp-edu-location">Vietnam</div>
+
     <p>
-      <small>2019–2021 · Vietnam</small>
-      <br />
-      <b>MSc in Organic Chemistry, Vietnam Academy of Science and Technology</b>
-      <br />
-      Developed a kinetic model for extracting essential oils from Mekong Delta citrus peels. Thesis grade 9.70/10.
+      Research on kinetic modelling and extraction of essential oils
+      from citrus fruit peels in the Mekong Delta.
     </p>
-  </section>
-  <section class="tp-rows" id="recognition">
-    <h2>Honors &amp; academic service</h2>
-    <p><b>2025 · Shinhan Bank Swith Global Scholarship</b><br/>Recognized for academic achievement and community contribution.</p>
-    <p><b>2025 · Golden Globe Science and Technology Award</b><br/>Top 20 nominee, Vietnam.</p>
-    <p><b>2024 · Outstanding Young Vietnamese Scientist in Korea</b></p>
-    <p><b>Peer review and conference service</b><br/>Reviewed more than 30 manuscripts for scientific journals and served as a session manager for Materials, Energy &amp; Environmental Technology at ACVYS 2024.</p>
-  </section>
+
+    <div class="tp-edu-tags">
+      <span>GPA: 3.54/4.00</span>
+      <span>Thesis grade: 9.70/10</span>
+    </div>
+
+    <p class="tp-edu-award">
+      🏅 Vingroup Innovation Foundation (VINIF) Scholarship
+    </p>
+  </div>
+
+  <a class="tp-edu-link" href="{{ '/cv/' | relative_url }}">
+    View Full Academic CV →
+  </a>
+</section>  
   <section class="tp-collaboration" id="collaboration">
     <h2>Research Collaboration</h2>
     <p>I welcome international research collaborations, academic exchanges and interdisciplinary discussions on advanced functional materials for photocatalysis and sustainable energy technologies.</p>
