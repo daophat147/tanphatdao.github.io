@@ -3,8 +3,8 @@
 # -----------------------------------------------------------------------------
 
 title: blank
-first_name: Phat
-middle_name: Tan
+first_name: Tan
+middle_name: Phat
 last_name: Dao
 
 contact_note: >
@@ -245,7 +245,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about.md
   - purgecss.config.js
   - README.md
   - readme_preview/
