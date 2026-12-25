@@ -81,7 +81,7 @@ nav_order: 1
     <div>
       <small>Food science · Vietnam</small>
       <h2>Postharvest processing and preservation of fruit</h2>
-      <p>My work in Vietnam also covered what happens to fruit between harvest and consumption. On the preservation side, I am interested in how handling and storage affect fruit quality and shelf life. On the processing side, I study how more of each harvest can be used, including citrus peels as a source of essential oils.</p>
+      <p>My research in Vietnam explores how to preserve the quality of local crops after harvest and make fuller use of what each harvest yields. I study how handling and storage affect fruit quality and shelf life, and I develop ways to turn agricultural by-products into foods, beverages, and useful ingredients. My projects range from extracting essential oils from citrus peels to developing products such as soft-dried fruit preserves, teas, and other drinks from locally available materials, including cashew apples and broken rice. By developing processing methods that local businesses can adopt, I aim to help bring these products to market and support a circular economy that increases the value of local crops and creates jobs in farming communities.</p>
     </div>
     <figure class="tp-processing">
       <img alt="Diagram showing enzymatic treatment and fermentation as routes for recovering useful compounds from food-processing residues" src="{{ '/assets/img/tp-about/food-processing.webp' | relative_url }}" decoding="async" />
