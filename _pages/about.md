@@ -114,6 +114,7 @@ nav_order: 1
       <span>GPA: 4.43/4.50</span>
       <span>Defense completed</span>
     </div>
+
   </div>
 
   <div class="tp-edu-card tp-edu-master">
@@ -135,6 +136,7 @@ nav_order: 1
     <p class="tp-edu-award">
       🏅 Vingroup Innovation Foundation (VINIF) Scholarship
     </p>
+
   </div>
 
   <a class="tp-edu-link" href="{{ '/cv/' | relative_url }}">
