@@ -1,5 +1,5 @@
 ---
-layout: profiles
+layout: people
 permalink: /people/
 title: people
 description: Researchers, academic collaborators, and scientific networks.
