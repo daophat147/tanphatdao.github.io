@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Research
 permalink: /projects/
 description: Research projects and scientific directions
 nav: true

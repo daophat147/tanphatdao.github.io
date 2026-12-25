@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: Repositories
 description: Scientific code and research tools for computational chemistry, materials science and data-driven discovery.
 nav: true
 nav_order: 4
